@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram Clone</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#000;color:#fff}
+  .header{display:flex;justify-content:space-between;align-items:center;padding:15px;border-bottom:1px solid #262626;position:sticky;top:0;background:#000}
+  .logo{font-size:28px;font-style:italic;font-weight:bold}
+  .stories{display:flex;gap:15px;padding:15px;overflow-x:auto}
+  .story{text-align:center;font-size:12px}
+  .story img{width:65px;height:65px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf)}
+  .post{border-bottom:1px solid #262626;padding-bottom:15px;margin-bottom:15px}
+  .user{display:flex;align-items:center;gap:10px;padding:10px 15px;font-weight:bold}
+  .user img{width:35px;height:35px;border-radius:50%}
+  .post-img{width:100%;height:400px;object-fit:cover}
+  .actions{padding:10px 15px;font-size:24px;display:flex;gap:15px}
+  .actions span{cursor:pointer}
+  .likes,.caption{padding:0 15px 5px;font-size:14px}
+  .bottom{display:flex;justify-content:space-around;padding:15px;border-top:1px solid #262626;position:fixed;bottom:0;width:100%;background:#000;font-size:24px}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">Instagram</div>
+  <div>❤️ 💬</div>
+</div>
+
+<div class="stories">
+  <div class="story"><img src="https://i.pravatar.cc/150?img=1"><p>Your story</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/150?img=2"><p>rahul</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/150?img=3"><p>priya</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/150?img=4"><p>arun</p></div>
+  <div class="story"><img src="https://i.pravatar.cc/150?img=5"><p>sneha</p></div>
+</div>
+
+<div class="post">
+  <div class="user"><img src="https://i.pravatar.cc/150?img=2"> rahul</div>
+  <img class="post-img" src="https://picsum.photos/600/400?random=1">
+  <div class="actions"><span onclick="like(this)">🤍</span><span>💬</span><span>↗️</span></div>
+  <p class="likes"><b>1,234 likes</b></p>
+  <p class="caption"><b>rahul</b> Beautiful day ❤️</p>
+</div>
+
+<div class="post">
+  <div class="user"><img src="https://i.pravatar.cc/150?img=3"> priya</div>
+  <img class="post-img" src="https://picsum.photos/600/400?random=2">
+  <div class="actions"><span onclick="like(this)">🤍</span><span>💬</span><span>↗️</span></div>
+  <p class="likes"><b>2,567 likes</b></p>
+  <p class="caption"><b>priya</b> My new post ✨</p>
+</div>
+
+<div style="height:70px"></div>
+<div class="bottom"><span>🏠</span><span>🔍</span><span>➕</span><span>🎬</span><span>👤</span></div>
+
+<script>
+function like(el){
+  el.textContent = el.textContent === "❤️" ? "🤍" : "❤️";
+}
+</script>
+
+</body>
+</html>
+Paste chesaka *Ctrl + S* save chesi, browser lo open cheyyi.
+
+Open ayyaka Instagram la kanipisthundha neeku?
